@@ -1,14 +1,14 @@
 # 🕯 Memento Mori
 
-## 05/12/2026
+## 06/12/2026
 
 Nascimento: 07/07/1997  
 Expectativa: 100 anos  
 
 Idade: 29 anos  
-Dias vividos: 10743  
-Dias restantes: 25782  
-Vida completada: 29.41%
+Dias vividos: 10744  
+Dias restantes: 25781  
+Vida completada: 29.42%
 
 ████████░░░░░░░░░░░░░░░░░░░░░░ 29%
 
